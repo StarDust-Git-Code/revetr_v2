@@ -1,0 +1,5 @@
+ultralytics
+opencv-python
+numpy
+# fast-slam (optional, needed for full SLAM)
+# pyslam @ git+https://github.com/luigifreda/pyslam.git
